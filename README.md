@@ -11,6 +11,17 @@
 
 [Try the public demo](https://sutradhar-kappa.vercel.app) to replay a sample booking. [Full-stack deployment guide](docs/DEPLOYMENT.md)
 
+## Explore the implementation
+
+| Area | Entry point |
+|---|---|
+| Agent and scheduling workflow | [Backend application](backend/app/) |
+| Integration contracts | [Shared interface specification](contract/CONTRACT.md) |
+| Evaluation | [Recorded results](backend/eval/latest.json) and [backend tests](backend/tests/) |
+| Demo scope | [Data and limitations](docs/DATA_AND_LIMITATIONS.md) |
+
+[Aditya’s project portfolio](https://github.com/Ar080804/my-projects) · [Team roles](TEAM.md)
+
 ---
 
 ## 📊 The numbers (from our real eval, not mock data)
