@@ -22,24 +22,24 @@ export function getUser(): User | null {
 export function signIn(u: User) {
   memory = u
   try { localStorage.setItem(KEY, JSON.stringify(u)) } catch { /* ignore */ }
-  window.dispatchEvent(new Event('sutradhar-auth'))
+  window.dispatchEvent(new Event('rightintro-auth'))
 }
 
 export function signOut() {
   memory = null
   setToken(null)
   try { localStorage.removeItem(KEY) } catch { /* ignore */ }
-  window.dispatchEvent(new Event('sutradhar-auth'))
+  window.dispatchEvent(new Event('rightintro-auth'))
 }
 
 export function useUser() {
   const [u, setU] = useState<User | null>(getUser)
   useEffect(() => {
     const f = () => setU(getUser())
-    window.addEventListener('sutradhar-auth', f)
+    window.addEventListener('rightintro-auth', f)
     window.addEventListener('storage', f)
     return () => {
-      window.removeEventListener('sutradhar-auth', f)
+      window.removeEventListener('rightintro-auth', f)
       window.removeEventListener('storage', f)
     }
   }, [])

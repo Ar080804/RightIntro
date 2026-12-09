@@ -119,7 +119,6 @@ export function LinkedInIcon({ size = 18 }: { size?: number }) {
 }
 
 export function Logo({ size = 26 }: { size?: number }) {
-  // A thread knotted through three beads: the sutradhar holding the strings.
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden className="logo">
       <defs>

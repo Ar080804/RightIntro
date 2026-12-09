@@ -1,4 +1,4 @@
-# Sutradhar deployment
+# RightIntro deployment
 
 The public demo replays newly authored fictional profiles in the browser. The public examples have no contact information, profile links or individual employment histories. The `vercel-deploy` branch also packages the FastAPI API and one optional Telegram worker. The API and worker share PostgreSQL. Local development continues to use SQLite when `DATABASE_URL` is empty.
 
@@ -13,12 +13,12 @@ The public demo replays newly authored fictional profiles in the browser. The pu
 
 ## Activate user and expert login
 
-Select **Login** in the site header to open `/login`. The page offers Google for users and LinkedIn for experts. `VITE_MOCK=true` enables the public guest demo. Signed-in accounts always use the real API and their own database-backed request history. Either provider needs a reachable production `DATABASE_URL` and `APP_URL=https://sutradhar-kappa.vercel.app` to issue sessions. Set client secrets in the server environment.
+Select **Login** in the site header to open `/login`. The page offers Google for users and LinkedIn for experts. `VITE_MOCK=true` enables the public guest demo. Signed-in accounts always use the real API and their own database-backed request history. Either provider needs a reachable production `DATABASE_URL` and `APP_URL=https://rightintro.vercel.app` to issue sessions. Set client secrets in the server environment.
 
 | Account | Vercel production settings | Authorized redirect URL |
 |---|---|---|
-| Google user | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` for a Web application | `https://sutradhar-kappa.vercel.app/api/auth/google/callback` |
-| LinkedIn expert | `LINKEDIN_CLIENT_ID`, `LINKEDIN_CLIENT_SECRET` for the LinkedIn developer app | `https://sutradhar-kappa.vercel.app/api/auth/linkedin/callback` |
+| Google user | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` for a Web application | `https://rightintro.vercel.app/api/auth/google/callback` |
+| LinkedIn expert | `LINKEDIN_CLIENT_ID`, `LINKEDIN_CLIENT_SECRET` for the LinkedIn developer app | `https://rightintro.vercel.app/api/auth/linkedin/callback` |
 
 In the LinkedIn developer app, enable **Sign In with LinkedIn using OpenID Connect** under Products and register the redirect URL under Auth. Redeploy after editing environment variables. `/api/auth/providers` returns a boolean for each provider. LinkedIn sign-in connects the member account. The separate onboarding service checks professional claims through Crustdata and links Telegram for booking messages. Set `VITE_ONBOARDING_URL` to that service when available.
 

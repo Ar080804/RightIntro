@@ -290,7 +290,7 @@ def step_outreach(r):
             waiting_for_expert = True
             continue
         first = e["name"].split()[0]
-        msg = (f"Namaste {first}! Sutradhar here. A client wants a {c['duration_min']}-min call on {c['topic']}, "
+        msg = (f"Namaste {first}! RightIntro here. A client wants a {c['duration_min']}-min call on {c['topic']}, "
                f"{_window_desc(c)}. Your listed rate is {rupees(e['rate_inr'])}. Are you free? "
                f"Reply with a time and price, e.g. \"7:15 for {e['rate_inr']}\", or \"no\".")
         db.set_outreach(rid, e["expert_id"], "contacted")
@@ -458,7 +458,7 @@ def step_book(r):
             return
         return _next_expert(rid, eid, "declined", f"Slot unavailable for {e['name']}; trying next expert")
     status = gcal.book(eid_cal, e, start, end,
-                       summary=f"Sutradhar: {c['topic']} call with {e['name']}",
+                       summary=f"RightIntro: {c['topic']} call with {e['name']}",
                        description=f"{c['duration_min']}-min expert call. Fee {rupees(offer['price'])}. Request {rid}.",
                        attendees=[e.get("email", ""), r.get("owner_email") or CLIENT_EMAIL])
     conf = f"{fmt_time(start)}, {rupees(offer['price'])}"
@@ -638,4 +638,4 @@ def start_worker():
                 traceback.print_exc()
             time.sleep(WORKER_TICK_S)
 
-    threading.Thread(target=loop, daemon=True, name="sutradhar-worker").start()
+    threading.Thread(target=loop, daemon=True, name="rightintro-worker").start()

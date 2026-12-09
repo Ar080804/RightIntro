@@ -85,7 +85,7 @@ export default function App() {
       {!authScreen && (
         <header className="topbar">
           <div className="topbar-in">
-            <NavLink to="/" className="brand"><Logo /> <span>Sutradhar</span></NavLink>
+            <NavLink to="/" className="brand"><Logo /> <span>RightIntro</span></NavLink>
             <nav>
               <NavLink to="/" end>Home</NavLink>
               <NavLink to="/new">New request</NavLink>
@@ -132,7 +132,7 @@ export default function App() {
 
       {!authScreen && (
         <footer className="foot">
-          Sutradhar · claims verified with Crustdata · negotiated on Telegram · booked on Google Calendar
+          RightIntro · claims verified with Crustdata · negotiated on Telegram · booked on Google Calendar
         </footer>
       )}
     </>

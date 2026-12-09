@@ -109,7 +109,7 @@ def _bot_loop():
                 m = re.match(r"^/start\s+([A-Za-z0-9_-]{16,64})$", text)
                 if not m:
                     if text.startswith("/start"):
-                        _tg("sendMessage", chat_id=chat, text="Hi! To join as an expert, open the Sutradhar "
+                        _tg("sendMessage", chat_id=chat, text="Hi! To join as an expert, open the RightIntro "
                             f"onboarding page and use the Connect Telegram button: {BASE}")
                     continue
                 row = _get(token=m.group(1))
@@ -208,7 +208,7 @@ def finish(token: str, linkedin_url: str) -> dict:
 # ---- web --------------------------------------------------------------------------------------------------
 # Look and feel: reuses Deepak's design system (frontend/src/index.css) so onboarding feels like the same app.
 
-app = FastAPI(title="Sutradhar expert onboarding")
+app = FastAPI(title="RightIntro expert onboarding")
 
 FRONTEND_CSS = ROOT / "frontend" / "src" / "index.css"
 APP_URL = os.getenv("APP_URL", "http://localhost:5173").rstrip("/")
@@ -279,12 +279,12 @@ def _css() -> str:
 def page(card: str, title: str = "Join as an expert", sub: str = "") -> HTMLResponse:
     sub_html = f"<p class='muted small'>{sub}</p>" if sub else ""
     return HTMLResponse(f"""<!doctype html><html lang=en data-theme=dark><head><meta charset=utf-8>
-<meta name=viewport content="width=device-width,initial-scale=1"><title>Sutradhar · Expert onboarding</title>
+<meta name=viewport content="width=device-width,initial-scale=1"><title>RightIntro · Expert onboarding</title>
 <link rel=preconnect href="https://fonts.googleapis.com"><link rel=preconnect href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel=stylesheet>
 <style>{_css()}</style></head><body><div class=auth>
 <section class=auth-art><div class=auth-art-in>
-  <div class=row>{LOGO}<span class=brand-word>Sutradhar</span></div>
+  <div class=row>{LOGO}<span class=brand-word>RightIntro</span></div>
   <h1 class=auth-line>Get paid for<br>short expert calls.<br><span class=muted-line>We just make sure</span> you're real.</h1>
   <ul class=auth-points>
     <li>{SHIELD} Sign in with LinkedIn: proves the account is yours</li>
@@ -296,7 +296,7 @@ def page(card: str, title: str = "Join as an expert", sub: str = "") -> HTMLResp
 <section class=auth-panel><div class=auth-card>
   <h2 class=auth-title>{title}</h2>{sub_html}
   {card}
-  <a class=ob-back href="{APP_URL}/login">← Back to Sutradhar</a>
+  <a class=ob-back href="{APP_URL}/login">← Back to RightIntro</a>
 </div></section></div></body></html>""")
 
 

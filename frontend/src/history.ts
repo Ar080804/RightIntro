@@ -48,6 +48,6 @@ export function addChat(rid: string, m: Omit<ChatMsg, 'id' | 't'>): ChatMsg {
   const list = [...listChat(rid), msg]
   chatMem[chatKey(rid)] = list
   try { localStorage.setItem(chatKey(rid), JSON.stringify(list)) } catch { /* ignore */ }
-  window.dispatchEvent(new CustomEvent('sutradhar-chat', { detail: rid }))
+  window.dispatchEvent(new CustomEvent('rightintro-chat', { detail: rid }))
   return msg
 }

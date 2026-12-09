@@ -29,7 +29,7 @@ function gcalLink(r: Request, who: string) {
     action: 'TEMPLATE',
     text: `Expert call with ${who}`,
     dates: `${gcalDate(b.start)}/${gcalDate(b.end)}`,
-    details: `Booked by Sutradhar.\nRequest: ${r.raw_text}\nPrice: ${inr(b.price_inr)}`,
+    details: `Booked by RightIntro.\nRequest: ${r.raw_text}\nPrice: ${inr(b.price_inr)}`,
   })
   return `https://calendar.google.com/calendar/render?${p}`
 }

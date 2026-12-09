@@ -1,15 +1,15 @@
-# 🧵 Sutradhar
+# RightIntro
 
 ### Type one sentence. Get a **verified** expert on your calendar.
 
 > *"Kal shaam 6 se 8 ke beech warehouse wale kisi expert se 20 minute baat karni hai, 2k tak."*
 >
-> Sutradhar finds the expert, **fact-checks their résumé against Crustdata**, **negotiates the price on Telegram**,
+> RightIntro finds the expert, **fact-checks their résumé against Crustdata**, **negotiates the price on Telegram**,
 > and **books the Google Calendar slot**. Every step is shown live, and code checks every decision the AI makes.
 
 **ContextCon 04 · IIT Kanpur** · Team: **Aditya** (backend & agent) · **Sunil** (integrations, eval, onboarding) · **Deepak** (frontend)
 
-[Try the public demo](https://sutradhar-kappa.vercel.app) to replay a sample booking. [Full-stack deployment guide](docs/DEPLOYMENT.md)
+[Try the public demo](https://rightintro.vercel.app) to replay a sample booking. [Full-stack deployment guide](docs/DEPLOYMENT.md)
 
 ## Explore the implementation
 
@@ -42,7 +42,7 @@
 ## 💡 What the agent does for you
 
 Booking one expert call usually means days of searching, cold messages and back-and-forth on price.
-Sutradhar's agent does all of it:
+RightIntro's agent does all of it:
 
 | You get | How the agent does it | What you see in the app |
 |---|---|---|
@@ -171,4 +171,4 @@ python -m backend.eval.negotiation_check     # negotiator agent: accept / declin
 
 ---
 
-<p align="center"><b>Sutradhar</b>: the one who holds the strings, so you don't have to.</p>
+<p align="center"><b>RightIntro</b> · Find and book an expert call.</p>

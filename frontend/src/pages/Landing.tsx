@@ -44,7 +44,7 @@ export default function Landing() {
             <br />by tonight.
           </h1>
           <p className="hero-sub">
-            Sutradhar finds the expert, fact-checks their résumé against Crustdata, haggles on Telegram
+            RightIntro finds the expert, fact-checks their résumé against Crustdata, haggles on Telegram
             and drops the call on your calendar. You just type one sentence.
           </p>
           <div className="hero-cta">

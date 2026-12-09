@@ -19,7 +19,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 # ---- isolate BEFORE importing the backend ----------------------------------
-EVAL_DB = Path(tempfile.gettempdir()) / "sutradhar_eval.db"
+EVAL_DB = Path(tempfile.gettempdir()) / "rightintro_eval.db"
 for suffix in ("", "-wal", "-shm"):
     Path(str(EVAL_DB) + suffix).unlink(missing_ok=True)
 os.environ["DATABASE_URL"] = ""

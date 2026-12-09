@@ -16,7 +16,7 @@ from collections import Counter
 from datetime import datetime
 from pathlib import Path
 
-EVAL_DB = Path(tempfile.gettempdir()) / "sutradhar_negotiation.db"
+EVAL_DB = Path(tempfile.gettempdir()) / "rightintro_negotiation.db"
 for suffix in ("", "-wal", "-shm"):
     Path(str(EVAL_DB) + suffix).unlink(missing_ok=True)
 os.environ["DATABASE_URL"] = ""

@@ -386,8 +386,8 @@ function ChatPanel({ req }: { req: Request }) {
 
   useEffect(() => {
     const f = (e: Event) => { if ((e as CustomEvent).detail === req.id) force((n) => n + 1) }
-    window.addEventListener('sutradhar-chat', f)
-    return () => window.removeEventListener('sutradhar-chat', f)
+    window.addEventListener('rightintro-chat', f)
+    return () => window.removeEventListener('rightintro-chat', f)
   }, [req.id])
   useEffect(() => { if (!sel && preferred) setSel(preferred) }, [sel, preferred])
 

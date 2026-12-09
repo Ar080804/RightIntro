@@ -28,7 +28,7 @@ export default function AuthPage() {
       <section className="auth-art">
         <DotField />
         <div className="auth-art-in">
-          <Link to="/" className="brand"><Logo size={30} /><span className="brand-word">Sutradhar</span></Link>
+          <Link to="/" className="brand"><Logo size={30} /><span className="brand-word">RightIntro</span></Link>
           <h1 className="auth-line">The right expert<br />is already out there.<br />
             <span className="muted-line">We make sure they're</span>{' '}
             <RotatingText className="grad-anim" words={['real.', 'verified.', 'available.', 'on budget.']} />
@@ -52,7 +52,7 @@ export default function AuthPage() {
             </>
           ) : (
             <>
-              <h2 className="auth-title">Log in to Sutradhar</h2>
+              <h2 className="auth-title">Log in to RightIntro</h2>
               {query.get('result') === 'cancelled' && <p role="status" className="auth-status">Sign-in was cancelled. You can try again.</p>}
               <div className="role-grid">
                 {choices.map(({ provider, label, role, caption, Icon: ProviderIcon }) => {

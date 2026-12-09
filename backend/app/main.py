@@ -27,7 +27,7 @@ async def lifespan(_app):
     yield
 
 
-app = FastAPI(title="Sutradhar", lifespan=lifespan)
+app = FastAPI(title="RightIntro", lifespan=lifespan)
 
 
 # Contract: every error body is {"error": str}
